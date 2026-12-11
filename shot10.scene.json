@@ -1,0 +1,135 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 5,
+  "background": "#241640",
+  "characters": {
+    "odin": "odin.toon.json",
+    "zeus": "zeus.toon.json",
+    "huginn": "huginn.toon.json",
+    "muninn": "muninn.toon.json"
+  },
+  "actors": [
+    {
+      "id": "odin",
+      "character": "odin",
+      "x": 310,
+      "y": 1640,
+      "scale": 1.35
+    },
+    {
+      "id": "zeus",
+      "character": "zeus",
+      "x": 770,
+      "y": 1640,
+      "scale": 1.2,
+      "flip": true
+    }
+  ],
+  "props": [
+    {
+      "id": "dust",
+      "art": "<g fill=\"#9a97a3\">\n<ellipse cx=\"-90\" cy=\"10\" rx=\"70\" ry=\"34\" opacity=\"0.85\"/>\n<ellipse cx=\"0\" cy=\"-16\" rx=\"90\" ry=\"44\" opacity=\"0.9\"/>\n<ellipse cx=\"95\" cy=\"8\" rx=\"66\" ry=\"30\" opacity=\"0.85\"/>\n<ellipse cx=\"-40\" cy=\"28\" rx=\"60\" ry=\"26\" opacity=\"0.7\"/>\n<ellipse cx=\"50\" cy=\"30\" rx=\"58\" ry=\"24\" opacity=\"0.7\"/>\n</g>",
+      "x": 540,
+      "y": 1500,
+      "scale": 2.2,
+      "z": 4
+    }
+  ],
+  "layers": [
+    {
+      "id": "arena",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\">\n<defs>\n  <linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0\" stop-color=\"#160b2e\"/><stop offset=\"0.45\" stop-color=\"#3b2364\"/>\n    <stop offset=\"0.75\" stop-color=\"#5a2f7a\"/><stop offset=\"1\" stop-color=\"#2c1848\"/>\n  </linearGradient>\n  <linearGradient id=\"ground\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n    <stop offset=\"0\" stop-color=\"#6a6774\"/><stop offset=\"1\" stop-color=\"#4a4753\"/>\n  </linearGradient>\n  <radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\">\n    <stop offset=\"0.55\" stop-color=\"#0a0614\" stop-opacity=\"0\"/>\n    <stop offset=\"1\" stop-color=\"#0a0614\" stop-opacity=\"0.55\"/>\n  </radialGradient>\n</defs>\n<rect width=\"1080\" height=\"1260\" fill=\"url(#sky)\"/>\n<circle cx=\"830\" cy=\"210\" r=\"72\" fill=\"#f5ead0\" opacity=\"0.95\"/>\n<circle cx=\"805\" cy=\"190\" r=\"14\" fill=\"#d9c9a3\" opacity=\"0.8\"/>\n<circle cx=\"850\" cy=\"235\" r=\"10\" fill=\"#d9c9a3\" opacity=\"0.8\"/>\n<g fill=\"#241640\">\n  <ellipse cx=\"180\" cy=\"180\" rx=\"220\" ry=\"55\"/><ellipse cx=\"330\" cy=\"150\" rx=\"180\" ry=\"48\"/>\n  <ellipse cx=\"700\" cy=\"330\" rx=\"260\" ry=\"60\"/><ellipse cx=\"880\" cy=\"300\" rx=\"190\" ry=\"50\"/>\n  <ellipse cx=\"120\" cy=\"420\" rx=\"200\" ry=\"50\"/><ellipse cx=\"950\" cy=\"520\" rx=\"210\" ry=\"55\"/>\n</g>\n<g fill=\"#33215c\">\n  <ellipse cx=\"220\" cy=\"205\" rx=\"180\" ry=\"38\"/><ellipse cx=\"730\" cy=\"355\" rx=\"210\" ry=\"40\"/>\n  <ellipse cx=\"950\" cy=\"545\" rx=\"170\" ry=\"38\"/>\n</g>\n<g fill=\"#4a2f6e\">\n  <ellipse cx=\"240\" cy=\"225\" rx=\"130\" ry=\"22\"/><ellipse cx=\"750\" cy=\"375\" rx=\"150\" ry=\"24\"/>\n</g>\n<polyline points=\"180,60 150,140 175,130 140,230 165,225 190,300\" fill=\"none\" stroke=\"#ffe97a\" stroke-width=\"6\" stroke-linejoin=\"round\" opacity=\"0.9\"/>\n<polyline points=\"180,60 150,140 175,130 140,230 165,225 190,300\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n<polyline points=\"900,120 880,190 905,180 875,270\" fill=\"none\" stroke=\"#ffe97a\" stroke-width=\"5\" stroke-linejoin=\"round\" opacity=\"0.7\"/>\n<g>\n  <polygon points=\"60,1250 150,980 240,1250\" fill=\"#120d24\"/>\n  <polygon points=\"120,1250 200,1020 280,1250\" fill=\"#171029\"/>\n  <polygon points=\"0,1250 60,1080 130,1250\" fill=\"#120d24\"/>\n</g>\n<g stroke=\"#3a3a44\" stroke-width=\"3\" fill=\"#6f6f78\">\n  <path d=\"M60 1250 L62 1010 Q62 970 95 968 L128 970 Q158 972 158 1010 L160 1250 Z\"/>\n  <path d=\"M210 1250 L212 960 Q212 920 245 918 L278 920 Q308 922 308 960 L310 1250 Z\"/>\n  <path d=\"M330 1250 L332 1040 Q332 1005 360 1003 L388 1005 Q414 1007 414 1040 L416 1250 Z\"/>\n</g>\n<g stroke=\"#454550\" stroke-width=\"2\" fill=\"none\">\n  <path d=\"M95 1000 L95 1200 M128 1000 L128 1200\"/>\n  <path d=\"M245 950 L245 1200 M278 950 L278 1200\"/>\n  <path d=\"M360 1035 L360 1200 M388 1035 L388 1200\"/>\n</g>\n<g stroke=\"#2e2e38\" stroke-width=\"3.3000000000000003\" stroke-linecap=\"round\" fill=\"none\" transform=\"translate(110 1080) rotate(0) scale(1.1)\">\n     <path d=\"M0 -16 L0 16 M0 -8 L8 -16 M0 -8 L-8 -16\"/>\n   </g><g stroke=\"#8a6d1a\" stroke-width=\"3.5999999999999996\" stroke-linecap=\"round\" fill=\"none\" transform=\"translate(262 1060) rotate(0) scale(1.2)\">\n     <path d=\"M0 -16 L0 16 M0 -8 L8 -16 M0 -8 L-8 -16\"/>\n   </g><g stroke=\"#2e2e38\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\" transform=\"translate(262 1150) rotate(0) scale(1)\">\n     <path d=\"M0 -16 L0 16 M0 -8 L8 -16 M0 -8 L-8 -16\"/>\n   </g><g stroke=\"#8a6d1a\" stroke-width=\"3.3000000000000003\" stroke-linecap=\"round\" fill=\"none\" transform=\"translate(375 1120) rotate(0) scale(1.1)\">\n     <path d=\"M0 -16 L0 16 M0 -8 L8 -16 M0 -8 L-8 -16\"/>\n   </g>\n<g>\n  <rect x=\"880\" y=\"820\" width=\"120\" height=\"430\" fill=\"#cfc8bd\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <g stroke=\"#a89f90\" stroke-width=\"3\"><path d=\"M905 830 L905 1240 M930 830 L930 1240 M955 830 L955 1240 M980 830 L980 1240\"/></g>\n  <rect x=\"860\" y=\"780\" width=\"160\" height=\"42\" fill=\"#ddd5c6\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <circle cx=\"880\" cy=\"800\" r=\"14\" fill=\"#ddd5c6\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <circle cx=\"1000\" cy=\"800\" r=\"14\" fill=\"#ddd5c6\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <rect x=\"855\" y=\"1240\" width=\"170\" height=\"26\" fill=\"#bfb6a6\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <rect x=\"848\" y=\"1266\" width=\"184\" height=\"24\" fill=\"#a89f90\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <path d=\"M700 1250 L704 1080 L760 1060 L764 1250 Z\" fill=\"#cfc8bd\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <path d=\"M690 1250 L770 1250 L780 1290 L680 1290 Z\" fill=\"#bfb6a6\" stroke=\"#241f2e\" stroke-width=\"4\"/>\n  <polygon points=\"700,1080 760,1060 745,1030 715,1035\" fill=\"#ddd5c6\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <polygon points=\"620,1290 700,1290 690,1330 610,1330\" fill=\"#bfb6a6\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n  <polygon points=\"820,1330 900,1330 890,1365 810,1365\" fill=\"#a89f90\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n</g>\n<rect y=\"1250\" width=\"1080\" height=\"670\" fill=\"url(#ground)\"/>\n<g stroke=\"#43414b\" stroke-width=\"4\">\n  <path d=\"M0 1420 L1080 1400 M0 1590 L1080 1610 M0 1760 L1080 1740\"/>\n  <path d=\"M270 1250 L260 1920 M540 1250 L550 1920 M810 1250 L800 1920\"/>\n</g>\n<g fill=\"#5c5a66\"><polygon points=\"0,1250 270,1250 260,1420 0,1420\"/><polygon points=\"540,1250 810,1250 800,1420 550,1420\"/></g>\n<g fill=\"#63616d\"><polygon points=\"270,1420 540,1420 550,1590 260,1590\"/><polygon points=\"810,1590 1080,1610 1080,1740 800,1740\"/></g>\n<ellipse cx=\"540\" cy=\"1560\" rx=\"390\" ry=\"95\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"6\" opacity=\"0.55\"/>\n<ellipse cx=\"540\" cy=\"1560\" rx=\"330\" ry=\"75\" fill=\"none\" stroke=\"#c9a227\" stroke-width=\"3\" opacity=\"0.35\"/>\n<g stroke=\"#2c2a31\" stroke-width=\"5\" fill=\"none\" stroke-linejoin=\"round\">\n  <polyline points=\"120,1500 200,1560 180,1640 260,1700\"/>\n  <polyline points=\"900,1480 850,1560 880,1660 820,1720\"/>\n  <polyline points=\"420,1800 480,1840 460,1900\"/>\n</g>\n\n  <polyline points=\"540,1240 505,1380 555,1520 510,1680 545,1800 520,1920\" fill=\"none\" stroke=\"#221f28\" stroke-width=\"14\" stroke-linejoin=\"round\"/>\n  <polyline points=\"540,1240 505,1380 555,1520 510,1680 545,1800 520,1920\" fill=\"none\" stroke=\"#7d6a4a\" stroke-width=\"3\" stroke-linejoin=\"round\" opacity=\"0.7\"/>\n  <polyline points=\"505,1380 430,1420 380,1500\" fill=\"none\" stroke=\"#221f28\" stroke-width=\"8\"/>\n  <polyline points=\"555,1520 640,1560 700,1640\" fill=\"none\" stroke=\"#221f28\" stroke-width=\"8\"/>\n<g fill=\"#7a7683\"><polygon points=\"640,1370 680,1360 690,1385 650,1392\"/><polygon points=\"180,1330 215,1325 220,1345 185,1350\"/><polygon points=\"880,1800 920,1790 930,1812 890,1818\"/></g>\n<rect width=\"1080\" height=\"1920\" fill=\"url(#vig)\"/>\n</svg>"
+    },
+    {
+      "id": "txt",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\"><text x=\"540\" y=\"560\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"110\" font-weight=\"900\" letter-spacing=\"2\" fill=\"#ffd23f\" stroke=\"#111111\" stroke-width=\"12\" paint-order=\"stroke\" stroke-linejoin=\"round\">OS DOIS</text>\n<text x=\"540\" y=\"690\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"110\" font-weight=\"900\" letter-spacing=\"2\" fill=\"#ffd23f\" stroke=\"#111111\" stroke-width=\"12\" paint-order=\"stroke\" stroke-linejoin=\"round\">DE PÉ!</text></svg>"
+    },
+    {
+      "id": "meter",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\">\n<text x=\"540\" y=\"64\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"34\" font-weight=\"900\" letter-spacing=\"6\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"7\" paint-order=\"stroke\">RAIO</text>\n<rect x=\"290\" y=\"82\" width=\"500\" height=\"36\" rx=\"18\" fill=\"#000000\" opacity=\"0.55\" stroke=\"#ffffff\" stroke-width=\"4\"/>\n<rect x=\"298\" y=\"90\" width=\"480\" height=\"20\" rx=\"10\" fill=\"#ffd23f\"/>\n<text x=\"810\" y=\"112\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"28\" font-weight=\"900\" fill=\"#ffd23f\" stroke=\"#111111\" stroke-width=\"6\" paint-order=\"stroke\">100%</text>\n</svg>"
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "odin",
+      "action": "play",
+      "clip": "idle"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "idle"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
+      "action": "set",
+      "channel": "controls.emotion",
+      "value": "dizzy"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "set",
+      "channel": "controls.emotion",
+      "value": "dizzy"
+    },
+    {
+      "at": 0.2,
+      "action": "fx",
+      "type": "smoke",
+      "x": 540,
+      "y": 1500,
+      "duration": 2.5,
+      "scale": 2.5
+    },
+    {
+      "at": 3.5,
+      "actor": "odin",
+      "action": "set",
+      "channel": "controls.emotion",
+      "value": "determined"
+    },
+    {
+      "at": 3.5,
+      "actor": "zeus",
+      "action": "set",
+      "channel": "controls.emotion",
+      "value": "determined"
+    },
+    {
+      "at": 3.5,
+      "actor": "odin",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.5,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    }
+  ],
+  "tracks": {
+    "props.dust.opacity": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        0.7
+      ],
+      [
+        4.8,
+        0.15
+      ]
+    ]
+  }
+}

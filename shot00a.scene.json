@@ -1,0 +1,344 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 5,
+  "background": "#241640",
+  "characters": {
+    "odin": "odin.toon.json",
+    "zeus": "zeus.toon.json",
+    "huginn": "huginn.toon.json",
+    "muninn": "muninn.toon.json"
+  },
+  "actors": [
+    {
+      "id": "odin",
+      "character": "odin",
+      "x": 80,
+      "y": 1040,
+      "scale": 1.6
+    },
+    {
+      "id": "zeus",
+      "character": "zeus",
+      "x": 980,
+      "y": 1980,
+      "scale": 1.4,
+      "flip": true
+    }
+  ],
+  "props": [
+    {
+      "id": "vs",
+      "art": "<g>\n<text x=\"0\" y=\"120\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"360\" font-weight=\"900\" font-style=\"italic\" letter-spacing=\"10\" fill=\"#ffffff\" stroke=\"#111111\" stroke-width=\"26\" paint-order=\"stroke\" stroke-linejoin=\"round\" transform=\"skewX(-6)\">VS</text>\n</g>",
+      "x": 540,
+      "y": 900,
+      "scale": 0.2,
+      "z": 11
+    },
+    {
+      "id": "banner",
+      "art": "<g transform=\"rotate(-2)\">\n<rect x=\"-410\" y=\"-65\" width=\"820\" height=\"130\" rx=\"16\" fill=\"#F6C543\" stroke=\"#111111\" stroke-width=\"6\"/>\n<text x=\"0\" y=\"23\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"64\" font-weight=\"900\" fill=\"#111111\">NÃO OLHE!</text>\n</g>",
+      "x": 1200,
+      "y": 1185,
+      "scale": 1,
+      "z": 12
+    },
+    {
+      "id": "flameL",
+      "art": "<g>\n<path d=\"M0,-75 C28,-30 40,0 32,42 C27,62 13,75 0,75 C-13,75 -27,62 -32,42 C-40,0 -28,-30 0,-75 Z\" fill=\"#ff9d00\" stroke=\"#241f2e\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<path d=\"M0,-30 C16,-5 22,12 17,35 C14,48 6,55 0,55 C-6,55 -14,48 -17,35 C-22,12 -16,-5 0,-30 Z\" fill=\"#ffd23f\"/>\n</g>",
+      "x": 130,
+      "y": 700,
+      "scale": 1,
+      "z": 13
+    },
+    {
+      "id": "flameR",
+      "art": "<g>\n<path d=\"M0,-75 C28,-30 40,0 32,42 C27,62 13,75 0,75 C-13,75 -27,62 -32,42 C-40,0 -28,-30 0,-75 Z\" fill=\"#ff9d00\" stroke=\"#241f2e\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<path d=\"M0,-30 C16,-5 22,12 17,35 C14,48 6,55 0,55 C-6,55 -14,48 -17,35 C-22,12 -16,-5 0,-30 Z\" fill=\"#ffd23f\"/>\n</g>",
+      "x": 950,
+      "y": 700,
+      "scale": 1,
+      "z": 13
+    },
+    {
+      "id": "boltW",
+      "art": "<g>\n<polygon points=\"10,-60 -25,10 -5,10 -15,60 25,-10 5,-10 15,-60\" fill=\"#ffffff\" stroke=\"#241f2e\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n</g>",
+      "x": 880,
+      "y": 620,
+      "scale": 0.9,
+      "z": 13
+    }
+  ],
+  "layers": [
+    {
+      "id": "card-bg",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\">\n<defs><linearGradient id=\"goldGrad\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFE27A\"/><stop offset=\"0.55\" stop-color=\"#F6C543\"/><stop offset=\"1\" stop-color=\"#F0A81C\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.5\" r=\"0.75\"><stop offset=\"0.6\" stop-color=\"#000000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000000\" stop-opacity=\"0.35\"/></radialGradient>\n<clipPath id=\"greenClip\"><polygon points=\"0,0 1080,0 1080,720 0,1210\"/></clipPath>\n<clipPath id=\"redClip\"><polygon points=\"0,1210 1080,720 1080,1920 0,1920\"/></clipPath>\n</defs>\n<polygon points=\"0,0 1080,0 1080,720 0,1210\" fill=\"#45B877\"/>\n<g clip-path=\"url(#greenClip)\"><polygon points=\"540,420 2040,420 2005,741\" fill=\"#5CC98A\"/><polygon points=\"540,420 1601,1481 1349,1683\" fill=\"#5CC98A\"/><polygon points=\"540,420 540,1920 219,1885\" fill=\"#5CC98A\"/><polygon points=\"540,420 -521,1481 -723,1229\" fill=\"#5CC98A\"/><polygon points=\"540,420 -960,420 -925,99\" fill=\"#5CC98A\"/><polygon points=\"540,420 -521,-641 -269,-843\" fill=\"#5CC98A\"/><polygon points=\"540,420 540,-1080 861,-1045\" fill=\"#5CC98A\"/><polygon points=\"540,420 1601,-641 1803,-389\" fill=\"#5CC98A\"/></g>\n<polygon points=\"0,1210 1080,720 1080,1920 0,1920\" fill=\"#A81E2C\"/>\n<g clip-path=\"url(#redClip)\"><polygon points=\"540,1500 2040,1500 2005,1821\" fill=\"#C04050\"/><polygon points=\"540,1500 1601,2561 1349,2763\" fill=\"#C04050\"/><polygon points=\"540,1500 540,3000 219,2965\" fill=\"#C04050\"/><polygon points=\"540,1500 -521,2561 -723,2309\" fill=\"#C04050\"/><polygon points=\"540,1500 -960,1500 -925,1179\" fill=\"#C04050\"/><polygon points=\"540,1500 -521,439 -269,237\" fill=\"#C04050\"/><polygon points=\"540,1500 540,0 861,35\" fill=\"#C04050\"/><polygon points=\"540,1500 1601,439 1803,691\" fill=\"#C04050\"/></g>\n<polygon points=\"0,1196 1080,706 1080,734 0,1224\" fill=\"#0d0d0d\"/>\n<polyline points=\"0,1210 1080,720\" fill=\"none\" stroke=\"#F6C543\" stroke-width=\"5\"/>\n<g stroke=\"#ffffff\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <polyline points=\"170,1135 198,1108 178,1092 212,1066\"/>\n  <polyline points=\"510,990 538,963 518,947 552,921\"/>\n  <polyline points=\"850,845 878,818 858,802 892,776\"/>\n</g>\n<text x=\"10\" y=\"165\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"170\" font-weight=\"900\" fill=\"url(#goldGrad)\" stroke=\"#111111\" stroke-width=\"15\" paint-order=\"stroke\" stroke-linejoin=\"round\">ODIN</text>\n<rect x=\"12\" y=\"185\" width=\"330\" height=\"58\" rx=\"10\" fill=\"#0d3d24\" opacity=\"0.6\" stroke=\"#3CBF76\" stroke-width=\"4\"/>\n<text x=\"177\" y=\"226\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"38\" font-weight=\"900\" letter-spacing=\"1\" fill=\"#3CBF76\">BATALHA</text>\n<g font-family=\"DejaVu Sans, sans-serif\" font-weight=\"900\" text-anchor=\"end\" stroke=\"#111111\" stroke-width=\"6\" paint-order=\"stroke\">\n<text x=\"1070\" y=\"330\" font-size=\"52\" fill=\"#F6C543\">NÓRDICO</text>\n<text x=\"1070\" y=\"400\" font-size=\"44\" fill=\"#ffffff\">• UM OLHO SÓ</text>\n<text x=\"1070\" y=\"460\" font-size=\"44\" fill=\"#ffffff\">• LANÇA GUNGNIR</text>\n<text x=\"1070\" y=\"520\" font-size=\"44\" fill=\"#ffffff\">• CORVOS</text>\n<text x=\"1070\" y=\"580\" font-size=\"44\" fill=\"#ffffff\">• RUNAS</text>\n</g>\n<rect width=\"1080\" height=\"1920\" fill=\"url(#vig)\"/>\n</svg>",
+      "z": -10
+    },
+    {
+      "id": "card-fg",
+      "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1080\" height=\"1920\" viewBox=\"0 0 1080 1920\">\n<defs><linearGradient id=\"goldGrad\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFE27A\"/><stop offset=\"0.55\" stop-color=\"#F6C543\"/><stop offset=\"1\" stop-color=\"#F0A81C\"/></linearGradient><linearGradient id=\"silverGrad\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFFFFF\"/><stop offset=\"1\" stop-color=\"#C9D2DC\"/></linearGradient></defs>\n<text x=\"1070\" y=\"1845\" text-anchor=\"end\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"175\" font-weight=\"900\" fill=\"url(#goldGrad)\" stroke=\"#111111\" stroke-width=\"15\" paint-order=\"stroke\" stroke-linejoin=\"round\">ZEUS</text>\n<g font-family=\"DejaVu Sans, sans-serif\" font-weight=\"900\" stroke=\"#111111\" stroke-width=\"6\" paint-order=\"stroke\">\n<text x=\"10\" y=\"1560\" font-size=\"52\" fill=\"#F6C543\">GRÉCIA</text>\n<text x=\"10\" y=\"1630\" font-size=\"44\" fill=\"#ffffff\">• RAIO</text>\n<text x=\"10\" y=\"1690\" font-size=\"44\" fill=\"#ffffff\">• ÁGUIA</text>\n<text x=\"10\" y=\"1750\" font-size=\"44\" fill=\"#ffffff\">• MONTE OLIMPO</text>\n<text x=\"10\" y=\"1810\" font-size=\"40\" fill=\"#ffffff\">• NINGUÉM ESCAPA DO RAIO</text>\n</g>\n<rect x=\"828\" y=\"1862\" width=\"242\" height=\"56\" rx=\"10\" fill=\"#F43E4D\" stroke=\"#7A0A18\" stroke-width=\"3\"/>\n<text x=\"949\" y=\"1902\" text-anchor=\"middle\" font-family=\"DejaVu Sans, sans-serif\" font-size=\"36\" font-weight=\"900\" fill=\"#ffffff\">ZEUS VS ODIN</text>\n</svg>",
+      "z": 10
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "odin",
+      "action": "walkTo",
+      "x": 330,
+      "y": 1040,
+      "duration": 0.7,
+      "clip": "walk"
+    },
+    {
+      "at": 0.7,
+      "actor": "zeus",
+      "action": "walkTo",
+      "x": 700,
+      "y": 1980,
+      "duration": 0.7,
+      "clip": "walk"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 1.4,
+      "action": "fx",
+      "type": "lightning",
+      "x": 540,
+      "y": 900,
+      "duration": 0.6,
+      "scale": 1.6
+    },
+    {
+      "at": 1.5,
+      "action": "fx",
+      "type": "burst",
+      "x": 540,
+      "y": 900,
+      "duration": 0.6,
+      "scale": 1.8
+    },
+    {
+      "at": 1.4,
+      "action": "shake",
+      "duration": 0.4,
+      "amount": 14
+    },
+    {
+      "at": 2,
+      "action": "fx",
+      "type": "fire",
+      "x": 130,
+      "y": 700,
+      "duration": 3,
+      "scale": 0.6
+    },
+    {
+      "at": 2,
+      "action": "fx",
+      "type": "fire",
+      "x": 950,
+      "y": 700,
+      "duration": 3,
+      "scale": 0.6
+    },
+    {
+      "at": 2.6,
+      "actor": "odin",
+      "action": "play",
+      "clip": "power"
+    },
+    {
+      "at": 2.6,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "power"
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "zoom": 1,
+      "duration": 1.4
+    },
+    {
+      "at": 1.4,
+      "action": "camera",
+      "zoom": 1.12,
+      "duration": 0.5
+    },
+    {
+      "at": 2,
+      "action": "camera",
+      "zoom": 1,
+      "duration": 0.8
+    },
+    {
+      "at": 2.8,
+      "action": "camera",
+      "zoom": 1.06,
+      "duration": 2.2
+    }
+  ],
+  "tracks": {
+    "props.vs.scale": [
+      [
+        0,
+        0.2
+      ],
+      [
+        1.4,
+        0.2
+      ],
+      [
+        1.7,
+        1.15
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3.5,
+        1.08
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4.5,
+        1.08
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "props.vs.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        1.4,
+        0
+      ],
+      [
+        1.5,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "props.banner.x": [
+      [
+        0,
+        1200
+      ],
+      [
+        2,
+        1200
+      ],
+      [
+        2.5,
+        540
+      ],
+      [
+        5,
+        540
+      ]
+    ],
+    "props.banner.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2.1,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "props.flameL.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2.2,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "props.flameR.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2.2,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "props.boltW.opacity": [
+      [
+        0,
+        0
+      ],
+      [
+        1.4,
+        0
+      ],
+      [
+        1.6,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ]
+  }
+}

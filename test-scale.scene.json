@@ -1,0 +1,9 @@
+{
+  "format": "toon-scene", "version": 1, "width": 540, "height": 960, "fps": 30, "duration": 2,
+  "background": "#3b2a63",
+  "characters": { "zeus": "zeus.toon.json" },
+  "actors": [ { "id": "zeus", "character": "zeus", "x": 270, "y": 900, "scale": 1.0 } ],
+  "props": [ { "id": "sphere", "art": "<circle r=\"80\" fill=\"#ffd23f\" stroke=\"#2b2238\" stroke-width=\"4\"/>", "x": 400, "y": 500, "scale": 0.2 } ],
+  "tracks": { "props.sphere.scale": [[0, 0.2], [1.5, 1.5]] },
+  "script": [ { "at": 0, "actor": "zeus", "action": "play", "clip": "idle" } ]
+}

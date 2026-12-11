@@ -1,0 +1,9 @@
+node_modules/
+renders/
+final-shots/
+audio-seg/
+*.mp4
+*.log
+concat-*.txt
+video-only.mp4
+audio-only.m4a

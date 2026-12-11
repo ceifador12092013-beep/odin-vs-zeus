@@ -1,0 +1,28 @@
+{
+  "format": "toon-scene",
+  "version": 1,
+  "width": 540,
+  "height": 960,
+  "fps": 30,
+  "duration": 3,
+  "background": "#2b1a4a",
+  "characters": {
+    "maya": "test-maya.toon.json"
+  },
+  "actors": [
+    {
+      "id": "maya",
+      "character": "maya",
+      "x": 270,
+      "y": 900
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "maya",
+      "action": "play",
+      "clip": "wave"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "format": "toon-scene", "version": 1, "width": 540, "height": 960, "fps": 30, "duration": 2,
+  "background": "#3b2a63",
+  "characters": { "zeus": "zeus.toon.json" },
+  "actors": [ { "id": "zeus", "character": "zeus", "x": 270, "y": 900, "scale": 1.0 } ],
+  "props": [ { "id": "bolt", "art": "<polygon points=\"0,-60 14,-14 4,-12 16,30 2,-6 -6,-8\" fill=\"#ffd23f\" stroke=\"#2b2238\" stroke-width=\"3\"/>", "x": 400, "y": 600, "scale": 1 } ],
+  "tracks": { "props.bolt.x": [[0, 400], [1, 100]], "props.bolt.y": [[0, 600], [1, 300]] },
+  "script": [ { "at": 0, "actor": "zeus", "action": "play", "clip": "idle" } ]
+}

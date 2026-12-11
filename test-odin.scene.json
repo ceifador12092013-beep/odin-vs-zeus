@@ -1,0 +1,7 @@
+{
+  "format": "toon-scene", "version": 1, "width": 540, "height": 960, "fps": 30, "duration": 2,
+  "background": "#3b2a63",
+  "characters": { "odin": "odin.toon.json" },
+  "actors": [ { "id": "odin", "character": "odin", "x": 270, "y": 900, "scale": 1.6 } ],
+  "script": [ { "at": 0, "actor": "odin", "action": "play", "clip": "idle" } ]
+}
