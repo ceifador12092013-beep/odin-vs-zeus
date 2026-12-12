@@ -108,17 +108,10 @@
       "clip": "stance"
     },
     {
-      "at": 3.6,
-      "actor": "odin",
-      "action": "face",
-      "direction": "right"
+      "at": 3.6, "actor": "odin", "action": "getUp", "duration": 1.2
     },
     {
-      "at": 3.6,
-      "actor": "odin",
-      "action": "play",
-      "clip": "rise",
-      "duration": 1.2
+      "at": 4.8, "actor": "odin", "action": "face", "direction": "right"
     },
     {
       "at": 4.7,
