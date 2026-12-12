@@ -108,16 +108,18 @@ Saída: `odin-vs-zeus-v4-final.mp4` (1080x1920, 30 fps, com áudio).
 | 09 | 5 s | Choque, explosão, arena racha; "PERDIDO PRA SEMPRE"; RAIO 100% |
 | 10 | 5 s | Poeira baixa; "OS DOIS DE PÉ!" |
 | 11 | 5 s | Golpe final de Zeus, Odin cai; "NÃO SOBREVIVEU" |
-| 12 | 5,5 s | "ZEUS VENCE!" + CTA "COMENTA A DUPLA!" |
+| 12 | 5,5 s | "ZEUS VENCE!" + CTA "COMENTA A PRÓXIMA BATALHA!" |
 
 ## Frases na tela (estilo @roletadofolcloreofc, exatas/adaptadas)
 
 Frases de 2–5 palavras em CAIXA ALTA, pergunta/desafio, sem rótulo de
-atacante/defensor (ordem do Daniel: é BATALHA). "ZÁS!" não existe no
-referencial — o impacto é "CRASH!" (amarelo, estilo quadrinhos, com linhas
-de movimento), a única onomatopeia vista nos vídeos. Faixa do cartão VS:
-"NÃO OLHE!". Textos por shot na tabela acima. Narração v2 S12: "Zeus
-vence! Comenta a dupla!"
+atacante/defensor (ordem do Daniel: é BATALHA). O impacto é "CRASH!"
+(amarelo, estilo quadrinhos, com linhas de movimento), a única
+onomatopeia vista nos vídeos. Faixa do cartão VS: "NÃO OLHE!". Textos
+por shot na tabela acima. CTA final (cena + legenda): "COMENTA A
+PRÓXIMA BATALHA!" — a narração v2 do S12 ainda fala o CTA antigo e
+precisa ser regravada antes de o áudio entrar (o render atual é sem
+áudio; narração e SFX vão no zip para pôr depois).
 
 ## Licenças
 
@@ -126,3 +128,37 @@ vence! Comenta a dupla!"
 - ffmpeg — LGPL/GPL (ferramenta de linha de comando)
 - Referências de estilo: https://www.youtube.com/shorts/6E9mlVPZFv4 e
   https://www.youtube.com/shorts/ta1H1XU7pJA
+
+## Correção 2026-12-12 — armas nas mãos + efeito por habilidade
+
+Reclamação do Daniel: armas flutuando sem serem seguradas e habilidades
+sempre com o mesmo efeito. Correções:
+
+- **Armas presas às mãos em todos os shots** com `grab` + `fit` do
+  animeStudio: o cabo da Gungnir / núcleo do raio fica exatamente no
+  anchor da mão em todo frame, o motor fecha a mão em "grip" e desenha a
+  mão por cima do cabo. A arma acompanha golpe, pose, esquiva e queda
+  (inclusive Odin caído continua segurando a Gungnir). A mira muda por
+  pose com swings (re-grabs em passos). Só sai da mão no arremesso:
+  raio do Zeus voa no shot02 e se reforma na mão; Gungnir voa no shot04,
+  acerta e retorna voando para a mão do Odin. Escudo rúnico (shot06) e
+  esfera elétrica (shot05) também são segurados na mão, não flutuam.
+  A arena foi para z=-10: prop segurado atrás do corpo ficava atrás da
+  camada da arena e a arma sumia.
+- **Cada habilidade com efeito próprio** (forma, movimento e cor do
+  personagem — nada do mesmo efeito recolorido):
+  - Odin (dourado/azul profundo): círculo de runas girando nos pés,
+    anel de runas azuis na mão/escudo, corvos bicando a cabeça do Zeus
+    com penas voando, rastro dourado da Gungnir, olho da sabedoria
+    brilhando azul.
+  - Zeus (amarelo/branco elétrico): raio ramificado caindo do céu na
+    mão, nuvem de tempestade girando sobre ele, esfera elétrica
+    estalando na mão com faiscas, trovão com onda de choque branca,
+    feixe amarelo disparado do raio da mão (shot11).
+- Shot03: Odin levanta com `getUp` antes de encarar o Zeus de novo
+  (nunca `face` em personagem caído sem `getUp`).
+- Validação com o próprio motor: `node validate.mjs` compila os 14
+  shots (parseScene + compileScene), confere cobertura do grab, posição
+  do cabo na mão, walkTo só no cartão VS, face/getUp, frases proibidas,
+  CTA e duração total de 74s. O workflow do GitHub Actions roda
+  `node validate.mjs <shot>` antes de renderizar cada shot.

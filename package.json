@@ -1,1 +1,17 @@
-{"author":"","dependencies":{"@anime-studio/core":"^0.6.2","@anime-studio/kit":"^0.6.2"},"description":"Odin vs Zeus — vídeo 2D chapado 1080x1920, animeStudio TypeScript, renderizado pelo GitHub Actions","keywords":[],"license":"MIT","main":"index.js","name":"video-odin-vs-zeus-v4","scripts":{"test":"echo \"Error: no test specified\" && exit 1"},"version":"4.0.0"}
+{
+  "author": "",
+  "dependencies": {
+    "@anime-studio/core": "^0.6.2",
+    "@anime-studio/kit": "^0.6.2"
+  },
+  "description": "Odin vs Zeus \u2014 v\u00eddeo 2D chapado 1080x1920, animeStudio TypeScript, renderizado pelo GitHub Actions",
+  "keywords": [],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "video-odin-vs-zeus-v4",
+  "scripts": {
+    "validate": "node validate.mjs",
+    "build": "node build-chars.mjs && node customize.mjs && node build-shots.mjs"
+  },
+  "version": "4.0.0"
+}

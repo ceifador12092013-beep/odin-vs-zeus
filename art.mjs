@@ -100,8 +100,14 @@ ${crack}
 }
 
 // ---- Props (drawn in their own local space, origin = grip/centre) ----
+// Grip at the origin: dark leather wrap + gold rings exactly where the hand
+// anchor sits (grab fit point [0,0]), so the hand visibly closes on the shaft.
 export const GUNGNIR = `<g>
 <rect x="-6" y="-250" width="12" height="440" rx="4" fill="#c9a227" stroke="${INK}" stroke-width="3"/>
+<rect x="-9" y="-24" width="18" height="48" rx="5" fill="#5a3a1a" stroke="${INK}" stroke-width="3"/>
+<path d="M-9 -12 L9 -20 M-9 0 L9 -8 M-9 12 L9 4 M-9 24 L9 16" stroke="#c9a227" stroke-width="3" fill="none"/>
+<rect x="-10" y="-30" width="20" height="7" rx="3" fill="#f6c543" stroke="${INK}" stroke-width="2"/>
+<rect x="-10" y="23" width="20" height="7" rx="3" fill="#f6c543" stroke="${INK}" stroke-width="2"/>
 <rect x="-6" y="-120" width="12" height="16" fill="#8a6d1a"/>
 <rect x="-6" y="30" width="12" height="16" fill="#8a6d1a"/>
 <rect x="-10" y="-238" width="20" height="10" rx="3" fill="#8a6d1a" stroke="${INK}" stroke-width="2"/>
@@ -113,8 +119,10 @@ export const GUNGNIR = `<g>
 <path d="M0 190 L-10 230 L0 218 L10 230 Z" fill="#8a6d1a" stroke="${INK}" stroke-width="2.5"/>
 </g>`;
 
+// Grip at the origin: bright core where Zeus's hand anchor closes on it.
 export const BOLT = `<g>
 <circle r="105" fill="${YELLOW}" opacity="0.18"/>
+<circle r="30" fill="#ffffff" opacity="0.55"/>
 <polygon points="10,-95 34,-30 16,-28 40,55 -6,-18 10,-20 -14,-95" fill="${YELLOW}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>
 <polygon points="10,-80 24,-35 12,-33 26,35 0,-12 10,-14 -2,-80" fill="#ffffff" opacity="0.85"/>
 <polyline points="34,-30 62,-10 78,-34" fill="none" stroke="${YELLOW}" stroke-width="6" stroke-linecap="round"/>
@@ -151,7 +159,10 @@ export const SHIELD = `<g>
 <g stroke="#4a6bb0" stroke-width="3"><path d="M-95 0 L95 0 M0 -95 L0 95 M-67 -67 L67 67 M67 -67 L-67 67"/></g>
 <circle r="30" fill="${GOLD}" stroke="${INK}" stroke-width="4"/>
 <circle r="12" fill="#1d2f5e" stroke="${INK}" stroke-width="3"/>
-<g stroke="${GOLD}" stroke-width="4" stroke-linecap="round" fill="none"><path d="M-60 -55 L-60 -25 M-60 -45 L-48 -55 M-60 -45 L-72 -55"/></g>
+<circle r="76" fill="none" stroke="#7fd4ff" stroke-width="4" opacity="0.85"/>
+${rune(-54, -54, 1.1, "#f6c543", -45)}${rune(0, -76, 1.1, "#7fd4ff", 0)}${rune(54, -54, 1.1, "#f6c543", 45)}
+${rune(-76, 0, 1.1, "#7fd4ff", -90)}${rune(76, 0, 1.1, "#f6c543", 90)}
+${rune(-54, 54, 1.1, "#f6c543", -135)}${rune(0, 76, 1.1, "#7fd4ff", 180)}${rune(54, 54, 1.1, "#f6c543", 135)}
 </g>`;
 
 export const SPHERE = `<g>
@@ -163,7 +174,33 @@ export const SPHERE = `<g>
   <polyline points="-95,-40 -60,-10 -80,30"/>
   <polyline points="90,-50 60,-5 85,25"/>
   <polyline points="-20,95 0,60 25,90"/>
+  <polyline points="-40,-100 -15,-65 -38,-38"/>
+  <polyline points="45,-95 28,-58 55,-30"/>
+  <polyline points="-105,55 -70,42 -88,12"/>
+  <polyline points="105,60 72,45 92,15"/>
 </g>
+<g stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" fill="none">
+  <polyline points="-70,-70 -38,-38 -58,-8"/>
+  <polyline points="70,-75 42,-40 66,-12"/>
+  <polyline points="0,105 -8,68 18,42"/>
+</g>
+</g>`;
+
+// Zeus storm cloud: dark swirling cluster with yellow cracks, centred on the
+// origin so rotation tracks read as the cloud turning above him.
+export const STORM_CLOUD = `<g>
+<circle cx="-105" cy="8" r="62" fill="#2c1a4d" stroke="${INK}" stroke-width="5"/>
+<circle cx="105" cy="4" r="66" fill="#2c1a4d" stroke="${INK}" stroke-width="5"/>
+<circle cx="-45" cy="-28" r="72" fill="#33215c" stroke="${INK}" stroke-width="5"/>
+<circle cx="48" cy="-34" r="76" fill="#3b2364" stroke="${INK}" stroke-width="5"/>
+<circle cx="0" cy="-58" r="58" fill="#452a73" stroke="${INK}" stroke-width="5"/>
+<ellipse cx="0" cy="34" rx="168" ry="40" fill="#241640"/>
+<path d="M-140 22 C-80 -2 -25 34 40 14 C85 0 125 18 155 8" fill="none" stroke="#5a2f7a" stroke-width="7" stroke-linecap="round"/>
+<path d="M-95 -48 C-45 -68 15 -44 65 -60" fill="none" stroke="#6a3f8f" stroke-width="6" stroke-linecap="round"/>
+<polyline points="-70,44 -92,82 -70,76 -98,120" fill="none" stroke="${YELLOW}" stroke-width="7" stroke-linejoin="round"/>
+<polyline points="-70,44 -92,82 -70,76 -98,120" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="58,40 38,74 60,68 34,108" fill="none" stroke="${YELLOW}" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="128,26 112,56 130,52 110,84" fill="none" stroke="${YELLOW}" stroke-width="5" stroke-linejoin="round" opacity="0.85"/>
 </g>`;
 
 export const DUST = `<g fill="#9a97a3">

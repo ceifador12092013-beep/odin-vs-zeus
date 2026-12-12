@@ -69,6 +69,22 @@
       "y": 620,
       "scale": 0.9,
       "z": 13
+    },
+    {
+      "id": "gungnir",
+      "art": "<g>\n<rect x=\"-6\" y=\"-250\" width=\"12\" height=\"440\" rx=\"4\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<rect x=\"-9\" y=\"-24\" width=\"18\" height=\"48\" rx=\"5\" fill=\"#5a3a1a\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<path d=\"M-9 -12 L9 -20 M-9 0 L9 -8 M-9 12 L9 4 M-9 24 L9 16\" stroke=\"#c9a227\" stroke-width=\"3\" fill=\"none\"/>\n<rect x=\"-10\" y=\"-30\" width=\"20\" height=\"7\" rx=\"3\" fill=\"#f6c543\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n<rect x=\"-10\" y=\"23\" width=\"20\" height=\"7\" rx=\"3\" fill=\"#f6c543\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n<rect x=\"-6\" y=\"-120\" width=\"12\" height=\"16\" fill=\"#8a6d1a\"/>\n<rect x=\"-6\" y=\"30\" width=\"12\" height=\"16\" fill=\"#8a6d1a\"/>\n<rect x=\"-10\" y=\"-238\" width=\"20\" height=\"10\" rx=\"3\" fill=\"#8a6d1a\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n<rect x=\"-10\" y=\"176\" width=\"20\" height=\"10\" rx=\"3\" fill=\"#8a6d1a\" stroke=\"#241f2e\" stroke-width=\"2\"/>\n<path d=\"M0 -330 C-26 -300 -24 -262 0 -238 C24 -262 26 -300 0 -330 Z\" fill=\"#dfe3ea\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<path d=\"M0 -322 L0 -246\" stroke=\"#9aa2b0\" stroke-width=\"3\"/>\n<path d=\"M-14 -310 C-10 -292 -8 -272 -4 -252\" stroke=\"#9aa2b0\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M14 -310 C10 -292 8 -272 4 -252\" stroke=\"#9aa2b0\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M0 190 L-10 230 L0 218 L10 230 Z\" fill=\"#8a6d1a\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n</g>",
+      "x": 0,
+      "y": 0,
+      "scale": 0.85,
+      "z": 5
+    },
+    {
+      "id": "bolt",
+      "art": "<g>\n<circle r=\"105\" fill=\"#ffd23f\" opacity=\"0.18\"/>\n<circle r=\"30\" fill=\"#ffffff\" opacity=\"0.55\"/>\n<polygon points=\"10,-95 34,-30 16,-28 40,55 -6,-18 10,-20 -14,-95\" fill=\"#ffd23f\" stroke=\"#241f2e\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<polygon points=\"10,-80 24,-35 12,-33 26,35 0,-12 10,-14 -2,-80\" fill=\"#ffffff\" opacity=\"0.85\"/>\n<polyline points=\"34,-30 62,-10 78,-34\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<polyline points=\"-14,-95 -40,-70 -58,-88\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<polyline points=\"40,55 66,72 84,56\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<polyline points=\"-6,-18 -34,4 -52,-12\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n</g>",
+      "x": 0,
+      "y": 0,
+      "scale": 1.2,
+      "z": 5
     }
   ],
   "layers": [
@@ -121,7 +137,7 @@
       "x": 540,
       "y": 900,
       "duration": 0.6,
-      "scale": 1.6
+      "scale": 0.8
     },
     {
       "at": 1.5,
@@ -167,6 +183,331 @@
       "actor": "zeus",
       "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
+      "action": "grab",
+      "prop": "gungnir",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -330
+          ],
+          "angle": -72,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "grab",
+      "prop": "bolt",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "handB"
+        },
+        {
+          "point": [
+            0,
+            -95
+          ],
+          "angle": -66,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.675,
+      "actor": "odin",
+      "action": "release",
+      "prop": "gungnir"
+    },
+    {
+      "at": 2.675,
+      "actor": "odin",
+      "action": "grab",
+      "prop": "gungnir",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -330
+          ],
+          "angle": -79.5,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.75,
+      "actor": "odin",
+      "action": "release",
+      "prop": "gungnir"
+    },
+    {
+      "at": 2.75,
+      "actor": "odin",
+      "action": "grab",
+      "prop": "gungnir",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -330
+          ],
+          "angle": -87,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.825,
+      "actor": "odin",
+      "action": "release",
+      "prop": "gungnir"
+    },
+    {
+      "at": 2.825,
+      "actor": "odin",
+      "action": "grab",
+      "prop": "gungnir",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -330
+          ],
+          "angle": -94.5,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.9,
+      "actor": "odin",
+      "action": "release",
+      "prop": "gungnir"
+    },
+    {
+      "at": 2.9,
+      "actor": "odin",
+      "action": "grab",
+      "prop": "gungnir",
+      "anchor": "hand",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "hand"
+        },
+        {
+          "point": [
+            0,
+            -330
+          ],
+          "angle": -102,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.675,
+      "actor": "zeus",
+      "action": "release",
+      "prop": "bolt"
+    },
+    {
+      "at": 2.675,
+      "actor": "zeus",
+      "action": "grab",
+      "prop": "bolt",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "handB"
+        },
+        {
+          "point": [
+            0,
+            -95
+          ],
+          "angle": -75.5,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.75,
+      "actor": "zeus",
+      "action": "release",
+      "prop": "bolt"
+    },
+    {
+      "at": 2.75,
+      "actor": "zeus",
+      "action": "grab",
+      "prop": "bolt",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "handB"
+        },
+        {
+          "point": [
+            0,
+            -95
+          ],
+          "angle": -85,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.825,
+      "actor": "zeus",
+      "action": "release",
+      "prop": "bolt"
+    },
+    {
+      "at": 2.825,
+      "actor": "zeus",
+      "action": "grab",
+      "prop": "bolt",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "handB"
+        },
+        {
+          "point": [
+            0,
+            -95
+          ],
+          "angle": -94.5,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.9,
+      "actor": "zeus",
+      "action": "release",
+      "prop": "bolt"
+    },
+    {
+      "at": 2.9,
+      "actor": "zeus",
+      "action": "grab",
+      "prop": "bolt",
+      "anchor": "handB",
+      "fit": [
+        {
+          "point": [
+            0,
+            0
+          ],
+          "anchor": "handB"
+        },
+        {
+          "point": [
+            0,
+            -95
+          ],
+          "angle": -104,
+          "fixed": true
+        }
+      ]
+    },
+    {
+      "at": 2.6,
+      "action": "fx",
+      "type": "magicCircle",
+      "actor": "odin",
+      "duration": 2.2,
+      "scale": 0.85,
+      "tilt": 0.32,
+      "fill": "#f6c543",
+      "color": "#1d4ed8"
+    },
+    {
+      "at": 2.6,
+      "action": "fx",
+      "type": "sparkle",
+      "actor": "odin",
+      "anchor": "eye",
+      "offset": [
+        0,
+        35
+      ],
+      "duration": 1.6,
+      "scale": 1.1,
+      "fill": "#7fd4ff",
+      "color": "#1d4ed8"
+    },
+    {
+      "at": 2.6,
+      "action": "fx",
+      "type": "lightning",
+      "x": 640,
+      "y": 1380,
+      "duration": 0.8,
+      "scale": 0.49500000000000005,
+      "fill": "#ffd23f",
+      "color": "#b8860b"
     },
     {
       "at": 0,

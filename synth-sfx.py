@@ -116,7 +116,7 @@ for j, t0 in enumerate((0.05, 0.42, 0.78)):
     x[i:i + m] += caw
 save("crow.wav", x * 0.9)
 
-# --- impact: punch thud "ZÁS!" (0.45 s) ---
+# --- impact: punch thud (0.45 s) ---
 n = int(0.45 * SR)
 t = np.arange(n) / SR
 x = np.sin(2 * np.pi * 90 * t) * env(n, 0.005, 0.12) * 0.9
