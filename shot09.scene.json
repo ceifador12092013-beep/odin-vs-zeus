@@ -67,14 +67,70 @@
     {
       "at": 0,
       "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
       "action": "play",
-      "clip": "power"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "zeus",
       "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 0.6,
+      "actor": "odin",
+      "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 0.6,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "power"
+    },
+    {
+      "at": 1.65,
+      "actor": "odin",
+      "action": "play",
+      "clip": "punch"
+    },
+    {
+      "at": 1.65,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "punch"
+    },
+    {
+      "at": 1.2,
+      "actor": "odin",
+      "action": "afterimage",
+      "duration": 0.8,
+      "count": 5,
+      "color": "#7fd4ff",
+      "tint": 0.6,
+      "opacity": 0.5
+    },
+    {
+      "at": 1.2,
+      "actor": "zeus",
+      "action": "afterimage",
+      "duration": 0.8,
+      "count": 5,
+      "color": "#ffd23f",
+      "tint": 0.6,
+      "opacity": 0.5
     },
     {
       "at": 2,
@@ -120,16 +176,28 @@
       "color": "#8a7a5a"
     },
     {
-      "at": 3.2,
+      "at": 2,
       "actor": "odin",
       "action": "play",
       "clip": "knocked"
     },
     {
-      "at": 3.2,
+      "at": 2,
       "actor": "zeus",
       "action": "play",
       "clip": "knocked"
+    },
+    {
+      "at": 3.4,
+      "actor": "odin",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.4,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
     }
   ],
   "tracks": {
@@ -139,8 +207,13 @@
         480
       ],
       [
-        1.8,
-        540
+        1.2,
+        480
+      ],
+      [
+        2,
+        540,
+        "easeIn"
       ]
     ],
     "props.bolt.x": [
@@ -149,8 +222,13 @@
         600
       ],
       [
-        1.8,
-        540
+        1.2,
+        600
+      ],
+      [
+        2,
+        540,
+        "easeIn"
       ]
     ],
     "props.gungnir.opacity": [
@@ -159,11 +237,11 @@
         1
       ],
       [
-        1.9,
+        2,
         1
       ],
       [
-        2,
+        2.05,
         0
       ]
     ],
@@ -173,12 +251,136 @@
         1
       ],
       [
-        1.9,
+        2,
         1
       ],
       [
-        2,
+        2.05,
         0
+      ]
+    ],
+    "actors.odin.x": [
+      [
+        0,
+        420
+      ],
+      [
+        0.6,
+        420
+      ],
+      [
+        1.2,
+        394,
+        "easeOut"
+      ],
+      [
+        2,
+        470,
+        "easeIn"
+      ],
+      [
+        2.35,
+        358,
+        "easeOut"
+      ],
+      [
+        3.4,
+        358
+      ],
+      [
+        4.4,
+        390,
+        "easeInOut"
+      ],
+      [
+        5,
+        390
+      ]
+    ],
+    "actors.zeus.x": [
+      [
+        0,
+        660
+      ],
+      [
+        0.6,
+        660
+      ],
+      [
+        1.2,
+        686,
+        "easeOut"
+      ],
+      [
+        2,
+        610,
+        "easeIn"
+      ],
+      [
+        2.35,
+        722,
+        "easeOut"
+      ],
+      [
+        3.4,
+        722
+      ],
+      [
+        4.4,
+        690,
+        "easeInOut"
+      ],
+      [
+        5,
+        690
+      ]
+    ],
+    "actors.odin.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        2,
+        1640
+      ],
+      [
+        2.17,
+        1580,
+        "easeOut"
+      ],
+      [
+        2.4,
+        1640,
+        "easeIn"
+      ],
+      [
+        5,
+        1640
+      ]
+    ],
+    "actors.zeus.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        2,
+        1640
+      ],
+      [
+        2.17,
+        1580,
+        "easeOut"
+      ],
+      [
+        2.4,
+        1640,
+        "easeIn"
+      ],
+      [
+        5,
+        1640
       ]
     ]
   }

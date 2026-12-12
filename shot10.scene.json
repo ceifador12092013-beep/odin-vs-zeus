@@ -57,6 +57,18 @@
     {
       "at": 0,
       "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
       "action": "play",
       "clip": "idle"
     },
@@ -129,6 +141,74 @@
       [
         4.8,
         0.15
+      ]
+    ],
+    "actors.odin.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1,
+        326,
+        "sineInOut"
+      ],
+      [
+        2,
+        306,
+        "sineInOut"
+      ],
+      [
+        3,
+        322,
+        "sineInOut"
+      ],
+      [
+        3.5,
+        322
+      ],
+      [
+        4.5,
+        352,
+        "easeInOut"
+      ],
+      [
+        5,
+        352
+      ]
+    ],
+    "actors.zeus.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1,
+        754,
+        "sineInOut"
+      ],
+      [
+        2,
+        774,
+        "sineInOut"
+      ],
+      [
+        3,
+        758,
+        "sineInOut"
+      ],
+      [
+        3.5,
+        758
+      ],
+      [
+        4.5,
+        728,
+        "easeInOut"
+      ],
+      [
+        5,
+        728
       ]
     ]
   }

@@ -47,15 +47,33 @@
   "script": [
     {
       "at": 0,
+      "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "zeus",
       "action": "play",
-      "clip": "power"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "odin",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
+    },
+    {
+      "at": 0.3,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "power"
     },
     {
       "at": 0,
@@ -63,6 +81,12 @@
       "action": "set",
       "channel": "controls.emotion",
       "value": "angry"
+    },
+    {
+      "at": 1.2,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 1.2,
@@ -111,10 +135,74 @@
       "amount": 16
     },
     {
+      "at": 2.2,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 3,
       "actor": "zeus",
       "action": "play",
       "clip": "pointUp"
     }
-  ]
+  ],
+  "tracks": {
+    "actors.zeus.x": [
+      [
+        0,
+        770
+      ],
+      [
+        0.3,
+        770
+      ],
+      [
+        1.15,
+        802,
+        "easeOut"
+      ],
+      [
+        1.35,
+        738,
+        "easeOut"
+      ],
+      [
+        2.2,
+        738
+      ],
+      [
+        3,
+        770,
+        "easeInOut"
+      ],
+      [
+        5,
+        770
+      ]
+    ],
+    "actors.odin.x": [
+      [
+        0,
+        310
+      ],
+      [
+        0.8,
+        310
+      ],
+      [
+        1.15,
+        284,
+        "easeOut"
+      ],
+      [
+        1.4,
+        284
+      ],
+      [
+        5,
+        284
+      ]
+    ]
+  }
 }

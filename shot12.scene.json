@@ -61,6 +61,18 @@
   "script": [
     {
       "at": 0,
+      "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "zeus",
       "action": "play",
       "clip": "cheer"
@@ -70,6 +82,18 @@
       "actor": "zeus",
       "action": "play",
       "clip": "pointUp"
+    },
+    {
+      "at": 2.5,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.6,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "cheer"
     },
     {
       "at": 0.2,
@@ -94,5 +118,64 @@
       "duration": 1.5,
       "scale": 1.2
     }
-  ]
+  ],
+  "tracks": {
+    "actors.zeus.x": [
+      [
+        0,
+        770
+      ],
+      [
+        2.5,
+        770
+      ],
+      [
+        3.5,
+        700,
+        "easeInOut"
+      ],
+      [
+        5.5,
+        700
+      ]
+    ],
+    "props.bolt.x": [
+      [
+        0,
+        620
+      ],
+      [
+        2.5,
+        620
+      ],
+      [
+        3.5,
+        660,
+        "easeInOut"
+      ],
+      [
+        5.5,
+        660
+      ]
+    ],
+    "props.bolt.y": [
+      [
+        0,
+        1000
+      ],
+      [
+        2.5,
+        1000
+      ],
+      [
+        3.5,
+        950,
+        "easeInOut"
+      ],
+      [
+        5.5,
+        950
+      ]
+    ]
+  }
 }

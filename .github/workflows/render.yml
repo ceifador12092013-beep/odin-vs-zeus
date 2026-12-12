@@ -1,8 +1,8 @@
 # Odin vs Zeus v4 — renderização pelo GitHub Actions
 #
 # O que faz: renderiza os 14 shots (1080x1920, 30 fps, animeStudio) EM PARALELO
-# — um job por shot (matrix) — depois muxa cada um com a narração energizante
-# v2 + efeitos sonoros e monta o MP4 final.
+# — um job por shot (matrix) — depois monta o MP4 final SEM AUDIO (ordem do Daniel 2026-12-12),
+# com legendas sincronizadas queimadas e verificacao dura de duracao.
 # Em repositório PÚBLICO no GitHub, o Actions é grátis e sem limite de minutos.
 # Estimativa: ~10-15 min no total (cada shot leva ~3-10 min sozinho, mas todos
 # rodam ao mesmo tempo). Localmente, sequencial, levava ~90 min.
@@ -110,7 +110,7 @@ jobs:
       - name: Install ffmpeg
         run: |
           sudo apt-get update -y
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
 
       - name: Download all rendered shots
         uses: actions/download-artifact@v4
@@ -125,7 +125,7 @@ jobs:
           test -s renders/shot00a.mp4
           test -s renders/shot12.mp4
 
-      - name: Mux narration + SFX and assemble final
+      - name: Assemble final SEM AUDIO (legendas queimadas, verificacao de duracao)
         run: |
           chmod +x assemble.sh mux-shot.sh
           ./assemble.sh

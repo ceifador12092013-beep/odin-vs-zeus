@@ -81,6 +81,18 @@
     {
       "at": 0,
       "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
       "action": "play",
       "clip": "stance"
     },
@@ -132,5 +144,45 @@
       "zoom": 1.05,
       "duration": 2
     }
-  ]
+  ],
+  "tracks": {
+    "actors.odin.x": [
+      [
+        0,
+        310
+      ],
+      [
+        3,
+        310
+      ],
+      [
+        3.5,
+        340,
+        "easeOut"
+      ],
+      [
+        5,
+        340
+      ]
+    ],
+    "actors.zeus.x": [
+      [
+        0,
+        770
+      ],
+      [
+        3,
+        770
+      ],
+      [
+        3.5,
+        740,
+        "easeOut"
+      ],
+      [
+        5,
+        740
+      ]
+    ]
+  }
 }

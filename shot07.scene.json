@@ -48,26 +48,51 @@
     {
       "at": 0,
       "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "zeus",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0.8,
       "actor": "zeus",
-      "action": "walkTo",
-      "x": 600,
-      "y": 1640,
-      "duration": 0.7,
+      "action": "play",
       "clip": "run"
     },
     {
-      "at": 1.5,
+      "at": 0.8,
+      "actor": "zeus",
+      "action": "afterimage",
+      "duration": 0.5,
+      "count": 5,
+      "color": "#ffd23f",
+      "tint": 0.6,
+      "opacity": 0.5
+    },
+    {
+      "at": 1.25,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "jump"
+    },
+    {
+      "at": 1.6,
       "actor": "zeus",
       "action": "play",
       "clip": "punch"
@@ -118,7 +143,7 @@
       "scale": 1.2
     },
     {
-      "at": 1.7,
+      "at": 1.6,
       "actor": "odin",
       "action": "play",
       "clip": "knocked"
@@ -130,19 +155,164 @@
       "amount": 14
     },
     {
+      "at": 2.1,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 2.8,
       "actor": "odin",
       "action": "play",
-      "clip": "idle"
-    },
-    {
-      "at": 3.2,
-      "actor": "zeus",
-      "action": "walkTo",
-      "x": 700,
-      "y": 1640,
-      "duration": 1,
-      "clip": "walk"
+      "clip": "stance"
     }
-  ]
+  ],
+  "tracks": {
+    "actors.zeus.x": [
+      [
+        0,
+        700
+      ],
+      [
+        0.8,
+        700
+      ],
+      [
+        1.25,
+        612,
+        "easeIn"
+      ],
+      [
+        1.6,
+        592,
+        "easeOut"
+      ],
+      [
+        2,
+        592
+      ],
+      [
+        2.4,
+        592
+      ],
+      [
+        2.75,
+        632,
+        "easeOut"
+      ],
+      [
+        3.1,
+        632
+      ],
+      [
+        3.45,
+        672,
+        "easeOut"
+      ],
+      [
+        5,
+        672
+      ]
+    ],
+    "actors.zeus.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.25,
+        1640
+      ],
+      [
+        1.6,
+        1495,
+        "easeOut"
+      ],
+      [
+        2,
+        1640,
+        "easeIn"
+      ],
+      [
+        2.4,
+        1640
+      ],
+      [
+        2.57,
+        1622
+      ],
+      [
+        2.75,
+        1640
+      ],
+      [
+        3.1,
+        1640
+      ],
+      [
+        3.27,
+        1622
+      ],
+      [
+        3.45,
+        1640
+      ],
+      [
+        5,
+        1640
+      ]
+    ],
+    "actors.odin.x": [
+      [
+        0,
+        480
+      ],
+      [
+        1.6,
+        480
+      ],
+      [
+        1.9,
+        398,
+        "easeOut"
+      ],
+      [
+        2.8,
+        398
+      ],
+      [
+        3.6,
+        448,
+        "easeInOut"
+      ],
+      [
+        5,
+        448
+      ]
+    ],
+    "actors.odin.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.6,
+        1640
+      ],
+      [
+        1.75,
+        1585,
+        "easeOut"
+      ],
+      [
+        1.95,
+        1640,
+        "easeIn"
+      ],
+      [
+        5,
+        1640
+      ]
+    ]
+  }
 }

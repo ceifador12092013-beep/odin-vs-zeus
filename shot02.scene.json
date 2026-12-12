@@ -56,15 +56,39 @@
   "script": [
     {
       "at": 0,
+      "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "zeus",
       "action": "play",
-      "clip": "power"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "odin",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
+    },
+    {
+      "at": 0.7,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "power"
+    },
+    {
+      "at": 1.5,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 1.5,
@@ -76,10 +100,10 @@
       "scale": 1.6
     },
     {
-      "at": 2,
+      "at": 2.2,
       "actor": "odin",
       "action": "play",
-      "clip": "scared"
+      "clip": "knocked"
     },
     {
       "at": 2.2,
@@ -98,6 +122,18 @@
       "y": 1300,
       "duration": 0.6,
       "scale": 1.5
+    },
+    {
+      "at": 2.4,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.1,
+      "actor": "odin",
+      "action": "play",
+      "clip": "stance"
     },
     {
       "at": 1.2,
@@ -157,6 +193,94 @@
       [
         2.4,
         0
+      ]
+    ],
+    "actors.zeus.x": [
+      [
+        0,
+        770
+      ],
+      [
+        0.7,
+        770
+      ],
+      [
+        1.45,
+        805,
+        "easeOut"
+      ],
+      [
+        1.65,
+        740,
+        "easeOut"
+      ],
+      [
+        2.2,
+        770,
+        "easeInOut"
+      ],
+      [
+        5,
+        770
+      ]
+    ],
+    "actors.odin.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1.9,
+        310
+      ],
+      [
+        2.15,
+        282,
+        "easeOut"
+      ],
+      [
+        2.2,
+        282
+      ],
+      [
+        2.45,
+        245,
+        "easeOut"
+      ],
+      [
+        3.1,
+        245
+      ],
+      [
+        3.7,
+        285,
+        "easeInOut"
+      ],
+      [
+        5,
+        285
+      ]
+    ],
+    "actors.odin.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        1.9,
+        1640
+      ],
+      [
+        2.02,
+        1618
+      ],
+      [
+        2.15,
+        1640
+      ],
+      [
+        5,
+        1640
       ]
     ]
   }

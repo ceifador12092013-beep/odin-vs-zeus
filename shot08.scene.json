@@ -48,6 +48,18 @@
     {
       "at": 0,
       "actor": "odin",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "zeus",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "odin",
       "action": "play",
       "clip": "power"
     },
@@ -56,6 +68,18 @@
       "actor": "zeus",
       "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 1,
+      "actor": "odin",
+      "action": "play",
+      "clip": "punch"
+    },
+    {
+      "at": 1.2,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 1,
@@ -74,6 +98,30 @@
       "anchor": "hand",
       "duration": 0.8,
       "scale": 1.3
+    },
+    {
+      "at": 2.2,
+      "actor": "odin",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 2.2,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.4,
+      "actor": "odin",
+      "action": "play",
+      "clip": "power"
+    },
+    {
+      "at": 3.4,
+      "actor": "zeus",
+      "action": "play",
+      "clip": "power"
     },
     {
       "at": 0,
@@ -97,5 +145,65 @@
       "zoom": 0.92,
       "duration": 5
     }
-  ]
+  ],
+  "tracks": {
+    "actors.odin.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1,
+        282,
+        "easeOut"
+      ],
+      [
+        1.3,
+        362,
+        "easeOut"
+      ],
+      [
+        2.2,
+        362
+      ],
+      [
+        3,
+        330,
+        "easeInOut"
+      ],
+      [
+        5,
+        330
+      ]
+    ],
+    "actors.zeus.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.2,
+        798,
+        "easeOut"
+      ],
+      [
+        1.5,
+        718,
+        "easeOut"
+      ],
+      [
+        2.2,
+        718
+      ],
+      [
+        3,
+        750,
+        "easeInOut"
+      ],
+      [
+        5,
+        750
+      ]
+    ]
+  }
 }
