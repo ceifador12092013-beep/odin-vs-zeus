@@ -187,8 +187,8 @@ scene({
     play(1.2, "zeus", "cheer"),
     play(2.8, "zeus", "stance"),
     // Rises already facing Zeus and ends in guard, never with his back turned.
-    face(3.6, "odin", "right"),
-    play(3.6, "odin", "rise", { duration: 1.2 }),
+    { at: 3.6, actor: "odin", action: "getUp", duration: 1.2 },
+    face(4.8, "odin", "right"),
     play(4.7, "odin", "stance"),
   ],
 });
