@@ -20,8 +20,11 @@ jobs:
           echo "SRC=$SRC"
           ls -la "$SRC"
           cp -a "$SRC"/. ./
+          cp .github/workflows/render.yml .github/workflows/render.yml.new
+          git checkout HEAD -- .github/workflows/render.yml
+          find .github/workflows -maxdepth 1 -type f \( -name '*.yml' -o -name '*.yaml' \) ! -name 'render.yml' ! -name 'extract-corrigido.yml' -delete
           rm -rf __MACOSX
-          rm -f odin-vs-zeus-codigo-corrigido.zip .github/workflows/extract-corrigido.yml
+          rm -f odin-vs-zeus-codigo-corrigido.zip
           ls -la .github/workflows/
           grep -R "COMENTA A PR" --include="*.mjs" --include="*.json" --include="*.md" . | head -20 || true
           git config user.name "ceifador12092013-beep"
