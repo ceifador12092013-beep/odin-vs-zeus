@@ -1,0 +1,32 @@
+name: Extract codigo corrigido Odin vs Zeus
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair zip na raiz e commitar versao corrigida
+        run: |
+          set -e
+          rm -rf /tmp/extract && mkdir -p /tmp/extract
+          unzip -q -o odin-vs-zeus-codigo-corrigido.zip -d /tmp/extract
+          SRC=/tmp/extract
+          if [ ! -f "$SRC/package.json" ]; then
+            COUNT=$(find /tmp/extract -mindepth 1 -maxdepth 1 -type d | wc -l)
+            if [ "$COUNT" = "1" ]; then SRC=$(find /tmp/extract -mindepth 1 -maxdepth 1 -type d); fi
+          fi
+          echo "SRC=$SRC"
+          ls -la "$SRC"
+          cp -a "$SRC"/. ./
+          rm -rf __MACOSX
+          rm -f odin-vs-zeus-codigo-corrigido.zip .github/workflows/extract-corrigido.yml
+          ls -la .github/workflows/
+          grep -R "COMENTA A PR" --include="*.mjs" --include="*.json" --include="*.md" . | head -20 || true
+          git config user.name "ceifador12092013-beep"
+          git config user.email "ceifador12092013-beep@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Versao corrigida Odin vs Zeus: armas nas maos, efeitos por habilidade, CTA COMENTA A PROXIMA BATALHA"
+          git push
